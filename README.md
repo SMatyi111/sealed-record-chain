@@ -1,0 +1,1 @@
+Hash chain of a private record set, started 2026-12-21. The records are revealed on or after 2027-11-10, together with the format and the verification rules. Until then this page holds hashes and timestamp proofs only.
